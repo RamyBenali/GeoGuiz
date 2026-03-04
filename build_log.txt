@@ -1,0 +1,52 @@
+
+> geoguiz@0.1.0 build
+> next build
+
+   Ôû¦ Next.js 15.1.0
+   - Environments: .env
+
+   Creating an optimized production build ...
+ Ô£ô Compiled successfully
+   Linting and checking validity of types ...
+
+./src/app/client-layout.tsx
+12:11  Warning: 'pathname' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/app/match/[id]/page.tsx
+14:8  Warning: 'ArcadeButton' is defined but never used.  @typescript-eslint/no-unused-vars
+40:9  Warning: 'setPhase' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+67:8  Warning: React Hook useEffect has missing dependencies: 'reset' and 'setMatch'. Either include them or remove the dependency array.  react-hooks/exhaustive-deps
+109:8  Warning: React Hook useEffect has a missing dependency: 'handleSubmitAnswer'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./src/app/match/[id]/results/page.tsx
+3:10  Warning: 'useEffect' is defined but never used.  @typescript-eslint/no-unused-vars
+3:21  Warning: 'useState' is defined but never used.  @typescript-eslint/no-unused-vars
+19:11  Warning: 'isCasual' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/app/room/[code]/page.tsx
+58:45  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+63:44  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/ui/TimerRing.tsx
+3:21  Warning: 'useState' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/lib/supabase/middleware.ts
+16:58  Warning: 'options' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/stores/roomStore.ts
+3:15  Warning: 'GameMode' is defined but never used.  @typescript-eslint/no-unused-vars
+21:53  Warning: 'get' is defined but never used.  @typescript-eslint/no-unused-vars
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
+Failed to compile.
+System.Management.Automation.RemoteException
+./src/lib/supabase/middleware.ts:15:24
+Type error: Parameter 'cookiesToSet' implicitly has an 'any' type.
+System.Management.Automation.RemoteException
+[0m [90m 13 |[39m                     [36mreturn[39m request[33m.[39mcookies[33m.[39mgetAll()[33m;[39m[0m
+[0m [90m 14 |[39m                 }[33m,[39m[0m
+[0m[31m[1m>[22m[39m[90m 15 |[39m                 setAll(cookiesToSet) {[0m
+[0m [90m    |[39m                        [31m[1m^[22m[39m[0m
+[0m [90m 16 |[39m                     cookiesToSet[33m.[39mforEach(({ name[33m,[39m value[33m,[39m options }) [33m=>[39m[0m
+[0m [90m 17 |[39m                         request[33m.[39mcookies[33m.[39m[36mset[39m(name[33m,[39m value)[0m
+[0m [90m 18 |[39m                     )[33m;[39m[0m
